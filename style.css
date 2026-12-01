@@ -909,3 +909,8 @@ img.photo{width:100%;height:auto;object-fit:cover;display:block}
 .c-card .msg{margin:0;color:var(--soft);font-size:14px}
 @media(max-width:860px){.contact2{grid-template-columns:minmax(0,1fr);min-height:0;gap:36px;padding:32px 0 56px}.c-left h1{font-size:clamp(48px,14vw,72px)}.c-meta{margin-top:28px}}
 @media(max-width:520px){.row2{grid-template-columns:1fr}.c-card{border-radius:20px}.c-card .btn.primary{width:100%;justify-content:center}}
+
+@media(max-width:720px){
+ .about-top{grid-template-columns:minmax(0,1fr);align-items:start;gap:28px}
+ .about-top .photo{width:100%;max-width:360px;height:auto}
+}
