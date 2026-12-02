@@ -7,3 +7,5 @@
   document.addEventListener('click',function(e){if(!nav.contains(e.target))set(false);});
   matchMedia('(min-width:561px)').addEventListener('change',function(m){if(m.matches)set(false);});
 })();
+/* home backdrop: double each column so it fills tall phone screens; the loop stays seamless */
+(function(){document.querySelectorAll('.hero3 .vcol').forEach(function(c){var k=[].slice.call(c.children);k.forEach(function(n){var m=n.cloneNode(true);m.setAttribute('aria-hidden','true');c.appendChild(m)})})})();

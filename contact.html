@@ -13,7 +13,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=1795900400">
+<link rel="stylesheet" href="style.css?v=1795900500">
 </head>
 <body>
 <nav><div class="wrap"><a class="brand" href="index.html">Nitai Weinberg</a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-links" aria-label="Menu"><span></span><span></span></button><div class="links" id="site-links"><a href="work.html">Work</a><a href="writing.html">Writing</a><a href="about.html">About</a><a href="contact.html" aria-current="page">Contact</a></div></div></nav>
@@ -47,6 +47,6 @@
 <script>(function(){var f=document.getElementById('f'),m=document.getElementById('m'),b=f.querySelector('button');f.addEventListener('submit',function(e){e.preventDefault();if(!f.reportValidity())return;var d=new FormData(f);var P={from_name:d.get('name'),reply_to:d.get('email'),message:'['+d.get('topic')+'] '+d.get('message')};b.disabled=true;m.textContent='Sending…';fetch('https://api.emailjs.com/api/v1.0/email/send',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({service_id:'service_wrnbapd',template_id:'template_vc7abxh',user_id:'qZCMk0yO7Rwu_EXe2',template_params:P})}).then(function(r){if(!r.ok)throw 0;m.textContent="Thanks! I'll get back to you soon.";f.reset()}).catch(function(){m.textContent='Something went wrong. Please try again.'}).finally(function(){b.disabled=false})})})();</script>
 </main>
 <footer><div class="wrap"><span>© 2026 Nitai Weinberg · Vancouver</span><div class="f-links"><a href="https://www.linkedin.com/in/nitaiweinberg/" target="_blank" rel="noopener">LinkedIn</a><a href="https://buildfoundations.substack.com/" target="_blank" rel="noopener">Substack</a></div></div></footer>
-<script src="nav.js?v=1795900100" defer></script>
+<script src="nav.js?v=1795900500" defer></script>
 </body>
 </html>
