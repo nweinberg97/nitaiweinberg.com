@@ -77,8 +77,8 @@ function preloadAll(){
 function build(){
  box.innerHTML='';var avail=box.clientWidth-70,row=null;
  var total=dims.reduce(function(a,d){return a+d[0]+4},0),n=B.length;
- var rows=Math.max(1,Math.ceil(total/avail)),k=rows===1?Math.min(2.2,(avail-8)/total):1;
- box.classList.add('fill');var lastRow=-1;
+ var phone=innerWidth<760,rows=phone?1:Math.max(1,Math.ceil(total/avail)),k=phone?1:(rows===1?Math.min(2.2,(avail-8)/total):1);
+ box.classList.toggle('fill',!phone);box.classList.toggle('scroll',phone);var lastRow=-1;
  B.forEach(function(b,i){
   var el=document.createElement('button');el.className='book';el.type='button';
   var w=Math.floor(dims[i][0]*k),h=Math.round(dims[i][1]*Math.min(1.3,k));
@@ -98,7 +98,7 @@ function show(i,el,user){var b=B[i];cur=i;
  box.querySelectorAll('.book').forEach(function(x){x.classList.toggle('on',x===el)});
  card.innerHTML='<div class="cover cv" data-i="'+i+'" style="--c:'+col[i][0]+';--t:'+col[i][1]+'"><span class="ft"><b>'+esc(b[0])+'</b><small>'+esc(b[1])+'</small></span></div><h3>'+esc(b[0])+'</h3><span class="by">'+esc(b[1])+'</span><p>'+esc(b[2])+'</p><a href="https://www.amazon.com/dp/'+b[5]+'" target="_blank" rel="noopener">View on Amazon ↗</a>';
  if(ready[i])attach(i);else load(i);
- if(user)card.scrollIntoView({behavior:'smooth',block:'nearest'});
+ if(user){if(box.classList.contains('scroll')){var r=box.getBoundingClientRect(),e=el.getBoundingClientRect();box.scrollBy({left:(e.left+e.width/2)-(r.left+r.width/2),behavior:'smooth'})}card.scrollIntoView({behavior:'smooth',block:'nearest'})}
 }
 build();lastW=box.clientWidth;
 show(0,box.querySelector('.book'));
