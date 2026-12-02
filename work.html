@@ -13,17 +13,17 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=1795900000">
+<link rel="stylesheet" href="style.css?v=1795900100">
 </head>
 <body>
-<nav><div class="wrap"><a class="brand" href="index.html">Nitai Weinberg</a><div class="links"><a href="work.html" aria-current="page">Work</a><a href="writing.html">Writing</a><a href="about.html">About</a><a href="contact.html">Contact</a></div></div></nav>
+<nav><div class="wrap"><a class="brand" href="index.html">Nitai Weinberg</a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-links" aria-label="Menu"><span></span><span></span></button><div class="links" id="site-links"><a href="work.html" aria-current="page">Work</a><a href="writing.html">Writing</a><a href="about.html">About</a><a href="contact.html">Contact</a></div></div></nav>
 <main>
 <div class="wrap">
 <div class="page-head work-page-head"><h1>Work</h1><p class="lede">Products I&#8217;ve designed and built.</p></div>
 
 <section class="prod" id="temro">
  <div class="phead"><h2><img class="plogo" src="temro/icon.png" alt="">Temro</h2><p>A calm focus timer for your Mac</p><span class="status"><i></i>Coming to the App Store soon</span></div>
- <div class="embed"><iframe id="temroFrame" allow="microphone" src="temro/index.html?v=1795743000" title="Temro: live preview of its landing page" scrolling="no"></iframe></div>
+ <div class="embed"><iframe id="temroFrame" allow="microphone" src="temro/index.html?v=1795900100" title="Temro: live preview of its landing page" scrolling="no"></iframe></div>
 </section>
 
 <section class="prod" id="lec">
@@ -47,5 +47,6 @@ addEventListener("resize",function(){["temroFrame","lhcFrame"].forEach(function(
 addEventListener("message",function(e){if(!e.data)return;var f=document.getElementById("temroFrame"),g=document.getElementById("lhcFrame");if(f&&e.data.temroHeight)fitE(f,e.data.temroHeight);if(g&&e.data.lhcHeight)fitE(g,e.data.lhcHeight);var tp=document.getElementById("temroProto"),lp=document.getElementById("lecProto");if(tp&&e.data.temroProtoHeight)tp.style.height=e.data.temroProtoHeight+"px";if(lp&&e.data.lecProtoHeight)lp.style.height=e.data.lecProtoHeight+"px"});</script>
 </main>
 <footer><div class="wrap"><span>© 2026 Nitai Weinberg · Vancouver</span><div class="f-links"><a href="https://www.linkedin.com/in/nitaiweinberg/" target="_blank" rel="noopener">LinkedIn</a><a href="https://buildfoundations.substack.com/" target="_blank" rel="noopener">Substack</a></div></div></footer>
+<script src="nav.js?v=1795900100" defer></script>
 </body>
 </html>

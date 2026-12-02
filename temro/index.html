@@ -196,8 +196,8 @@ footer a:hover { color: var(--cream); }
 @keyframes rise { from { transform: translateY(18px); } }
 
 @media (max-width: 900px) { .tiles, .plans { grid-template-columns: minmax(0, 1fr); } nav ul { display: none; } nav .btn { margin-left: auto; } }
-@media (min-width: 600px) and (max-width: 900px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width:600px){.tiles{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.tiles::-webkit-scrollbar{display:none}.tiles>*{flex:0 0 84%;scroll-snap-align:start}}
+@media (min-width: 500px) and (max-width: 900px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width:499px){.tiles{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.tiles::-webkit-scrollbar{display:none}.tiles>*{flex:0 0 84%;scroll-snap-align:start}}
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .v-type .tw { max-width: none; } .v-blocks .names span:first-child { opacity: 1; } }
 
 /* embedded in nitai's site: arrows + dots so it's obvious there's more */
@@ -213,6 +213,20 @@ footer a:hover { color: var(--cream); }
 .strip{scroll-snap-type:x mandatory;scroll-behavior:smooth}
 .strip img{scroll-snap-align:center}
 .rise{animation:none!important}
+
+/* phone polish: full-width screenshots, a tidy typing box, calmer spacing */
+@media (max-width:599px){
+ .hero{padding-block:40px 8px}
+ section{padding-block:56px 8px}
+ .strip{grid-auto-columns:100%;gap:12px}
+ .sarr{width:38px;height:38px;font-size:20px}
+ .type{margin-top:28px}
+ .type-in{padding:16px 16px;min-height:60px;gap:12px}
+ .type-st{padding:0 14px;font-size:12.5px}
+ .type-st>*:not(kbd){min-width:0;flex-shrink:1;overflow:hidden;text-overflow:ellipsis}
+ .type-st kbd{flex:none}
+}
+@media (max-width:379px){.type-st kbd{display:none}}
 </style>
 </head>
 <body>
